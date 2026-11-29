@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="İslami dijital kitap kütüphanesi.">
+  <meta name="theme-color" content="#173f32">
+  <title>İslam Kitapları | Dijital Kütüphane</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script><script defer src="js/app.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="./"><img src="assets/logo.svg" alt="İslam Kitapları"><span>İslam Kitapları<small>Dijital Kütüphane</small></span></a>
+  <nav><a href="#kitaplar">Kitaplar</a><a href="#kategoriler">Kategoriler</a><button id="favoritesToggle" class="nav-button">♡ Favoriler</button><button id="themeToggle" class="icon-button" aria-label="Gece modunu değiştir">☾</button></nav>
+</header>
+<main>
+  <section class="hero"><div class="hero-copy"><span class="eyebrow">İLİM • OKUMA • PAYLAŞMA</span><h1>Bilgiye açılan<br><em>huzurlu bir kapı.</em></h1><p>Faydalı eserleri keşfedin, çevrimiçi okuyun veya PDF olarak indirin.</p><a class="button button-light" href="#kitaplar">Kitapları keşfet <span>→</span></a></div><div class="hero-mark" aria-hidden="true"><img src="assets/logo.svg" alt=""></div></section>
+  <section class="section" id="kategoriler"><div class="section-heading"><div><span class="eyebrow">KEŞFET</span><h2>Kategoriler</h2></div></div><div id="categoryChips" class="category-chips"><button class="chip active" data-category="all">Tüm kitaplar</button></div></section>
+  <section class="section books-section" id="kitaplar"><div class="section-heading"><div><span class="eyebrow">KÜTÜPHANE</span><h2 id="booksHeading">Kitaplık</h2><p class="muted" id="booksCount">Kitaplar yükleniyor…</p></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Kitap veya yazar ara…" aria-label="Kitap ara"></label></div><div id="booksGrid" class="books-grid"><div class="empty-state">Kitaplar yükleniyor…</div></div></section>
+  <section class="quote-band"><p>“İlim öğrenmek, her Müslümana farzdır.”</p><span>— Hadis-i şerif</span></section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="./"><img src="assets/logo.svg" alt=""><span>İslam Kitapları<small>Dijital Kütüphane</small></span></a><p>Faydalı ilmin paylaşılması niyetiyle.</p><a href="admin.html">Yönetici girişi</a></footer>
+<div id="detailModal" class="modal" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-card"><button class="modal-close" data-close aria-label="Kapat">×</button><div id="detailContent"></div></article></div>
+<div id="toast" class="toast" role="status"></div>
+</body></html>
