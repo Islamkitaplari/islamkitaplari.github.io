@@ -87,8 +87,8 @@
     if (session) {
       const { data, error } = await db
         .from('admin_users')
-        .select('id')
-        .eq('id', session.user.id)
+        .select('uuid')
+        .eq('uuid', session.user.id)
         .maybeSingle();
 
       if (data && !error) {
